@@ -62,9 +62,22 @@
 
 ```text
 rtes-project/
+│
 ├── README.md
-└── sessions/
-    └── session-01.md
+│
+├── sessions/
+│   ├── session-01.md
+│   ├── session-02.md
+│   ├── session-03.md
+│   ├── session-08.md
+│   ├── session-09.md
+│   ├── session-10.md
+│   ├── session-11.md
+│   └── session-12.md
+│
+├── hw-4-memory_map.md
+├── hw-5-main.c
+└── hw-6-memory_budget.md
 ```
 
 | فایل | کاربرد |
